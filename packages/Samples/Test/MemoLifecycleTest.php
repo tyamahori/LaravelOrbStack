@@ -27,9 +27,9 @@ final class MemoLifecycleTest extends TestCase
         $repository = new FakeMemoStore();
         $index = new FakeMemoStore();
         $cache = new FakeMemoStore();
-        $memo = (new PublishMemo(new MockClock('2026-09-13 06:15:30'), $repository, $index, $cache))('前', '前の本文');
+        $memo = new PublishMemo(new MockClock('2026-09-13 06:15:30'), $repository, $index, $cache)('前', '前の本文');
 
-        $edited = (new EditMemo($repository, $index, $cache))($memo->id, '後', '後の本文');
+        $edited = new EditMemo($repository, $index, $cache)($memo->id, '後', '後の本文');
 
         self::assertSame($memo->id, $edited->id);
         self::assertSame($memo->publishedAt, $edited->publishedAt);
@@ -42,24 +42,24 @@ final class MemoLifecycleTest extends TestCase
     public function 編集はキャッシュにしか残っていないメモを見つからない扱いにする(): void
     {
         $cache = new FakeMemoStore();
-        $memo = (new PublishMemo(new MockClock(), new FakeMemoStore(), new FakeMemoStore(), $cache))('見出し', '本文');
+        $memo = new PublishMemo(new MockClock(), new FakeMemoStore(), new FakeMemoStore(), $cache)('見出し', '本文');
 
         $this->expectException(MemoNotFound::class);
 
-        (new EditMemo(new FakeMemoStore(), new FakeMemoStore(), $cache))($memo->id, '後', '後の本文');
+        new EditMemo(new FakeMemoStore(), new FakeMemoStore(), $cache)($memo->id, '後', '後の本文');
     }
 
     #[Test]
     public function 削除すると保存先と索引とキャッシュから消え表示できなくなる(): void
     {
         $store = new FakeMemoStore();
-        $memo = (new PublishMemo(new MockClock(), $store, $store, $store))('見出し', '本文');
+        $memo = new PublishMemo(new MockClock(), $store, $store, $store)('見出し', '本文');
 
-        (new DeleteMemo($store, $store, $store))($memo->id);
+        new DeleteMemo($store, $store, $store)($memo->id);
 
         self::assertSame([], $store->latest());
         $this->expectException(MemoNotFound::class);
-        (new ShowMemo($store, $store))($memo->id);
+        new ShowMemo($store, $store)($memo->id);
     }
 
     #[Test]
@@ -67,6 +67,6 @@ final class MemoLifecycleTest extends TestCase
     {
         $this->expectException(MemoNotFound::class);
 
-        (new DeleteMemo(new FakeMemoStore(), new FakeMemoStore(), new FakeMemoStore()))(new MemoId('20260913-061530-000001'));
+        new DeleteMemo(new FakeMemoStore(), new FakeMemoStore(), new FakeMemoStore())(new MemoId('20260913-061530-000001'));
     }
 }
