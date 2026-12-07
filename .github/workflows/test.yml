@@ -186,7 +186,7 @@ jobs:
       - name: actionlint
         uses: docker://rhysd/actionlint:1.7.12@sha256:b1934ee5f1c509618f2508e6eb47ee0d3520686341fec936f3b79331f9315667
       - name: zizmor
-        uses: docker://ghcr.io/zizmorcore/zizmor:1.32.0@sha256:3014cc8f68f663935f69b3c3e0e41f5ce102b268d97db13db0f62208747f860d
+        uses: docker://ghcr.io/zizmorcore/zizmor:1.33.1@sha256:ecd3ffe6158de1322e05a044ed43749bee12b1dccb7e1a7859bc6ac4b2a1c516
         env:
           GH_TOKEN: ${{ github.token }}
         with:
@@ -196,7 +196,7 @@ jobs:
         with:
           args: hadolint .docker/php.apache.Dockerfile .docker/php.franken.Dockerfile
       - name: Trivy config
-        uses: docker://aquasec/trivy:0.76.2@sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb
+        uses: docker://aquasec/trivy:0.77.0@sha256:6c905f47039ccead7e05e9c452b9a880e02d5a410d7eb6b70fa71fd9f7f54a36
         with:
           args: config --exit-code 1 --ignorefile libConfig/trivyignore .
       - name: gitleaks
@@ -209,11 +209,11 @@ jobs:
         with:
           args: git --redact --verbose .
       - name: SQLFluff
-        uses: docker://sqlfluff/sqlfluff:4.5.0@sha256:8a408e8f236e922fc128e06d634c74f4c683394970c8ffc5d44100a341e3adf0
+        uses: docker://sqlfluff/sqlfluff:4.6.0@sha256:1b2922dfbca4b62ab7a560af69e9691abb2c120edd2832d724370bae18451dfa
         with:
           args: lint --config libConfig/sqlfluff.cfg database .docker
       - name: Setup Node
-        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: lts/*
           cache: npm
@@ -338,7 +338,7 @@ jobs:
           cache-from: type=gha,scope=e2e-franken
           cache-to: type=gha,scope=e2e-franken,mode=max
       - name: Setup Node
-        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: lts/*
           # This job writes the image build cache (cache-to above), so it restores no npm cache.
