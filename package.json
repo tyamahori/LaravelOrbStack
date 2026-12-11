@@ -5,7 +5,7 @@
     "mdCheck": "markdownlint-cli2 --config libConfig/markdownlint-cli2.jsonc && textlint --config libConfig/textlintrc.json README.md AGENTS.md docs"
   },
   "devDependencies": {
-    "@playwright/test": "1.65.1",
+    "@playwright/test": "1.65.2",
     "markdownlint-cli2": "0.24.2",
     "textlint": "16.1.4",
     "textlint-rule-preset-ja-technical-writing": "12.1.0"
