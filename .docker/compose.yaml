@@ -5,7 +5,7 @@ x-common-settings: &healthcheck-settings
 name: laravelorbstack
 services:
   balancer:
-    image: nginx:1.31.10@sha256:a786635fd3c7b9a57ea089ab1c0713e510f3b548b65fe699ce3d59e4a926b37e
+    image: nginx:1.31.11@sha256:cacb487b866d9ff19a3c0080eff3cd5279eb9fdf7cb87a8d7b2a48670c558d05
     depends_on:
       php-app:
         condition: service_started
@@ -23,7 +23,7 @@ services:
       - app
 
   cache:
-    image: redis:8.4.9-alpine3.22@sha256:c64b96d6536e15e0ab770ad32fd52e8022ba87cd2c3bcc97c031e50a75176ad3
+    image: redis:8.4.10-alpine3.22@sha256:0c0e8ac24792a847348f32f0f319315f450ce05b497cc5ca73aaaa60021e3b45
     volumes:
       - type: volume
         source: cache
@@ -47,7 +47,7 @@ services:
       - cli
 
   mail:
-    image: axllent/mailpit:v1.34.1@sha256:1c0beb8db617aa61841cfcbb166529a6c246f606059038e3b0bf08d609fbfb3d
+    image: axllent/mailpit:v1.35.0@sha256:e8e223dffcee725fc0e54371980e4c640a8994bcc38426a381f71988ef0749ec
     networks:
       default:
         aliases:
@@ -226,7 +226,7 @@ services:
       - cli
 
   session:
-    image: redis:8.4.9-alpine3.22@sha256:c64b96d6536e15e0ab770ad32fd52e8022ba87cd2c3bcc97c031e50a75176ad3
+    image: redis:8.4.10-alpine3.22@sha256:0c0e8ac24792a847348f32f0f319315f450ce05b497cc5ca73aaaa60021e3b45
     volumes:
       - type: volume
         source: session
@@ -250,7 +250,7 @@ services:
       - cli
 
   setUpStorage:
-    image: amazon/aws-cli:2.43.3@sha256:60216609894490414bd7b7e59738bd5fccbc885d131dd2d862c704766307c25d
+    image: amazon/aws-cli:2.43.7@sha256:7c55c4b0a46756763006bc78766dcbcbb30f1642f26a5ec73b31af255bff12bd
     depends_on:
       storage:
         condition: service_healthy
