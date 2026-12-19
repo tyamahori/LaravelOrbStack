@@ -114,7 +114,7 @@
             "phpstan/extension-installer": true
         },
         "nextPhp": "8.7",
-        "composerVersion": "2.11.3"
+        "composerVersion": "2.11.4"
     },
     "minimum-stability": "stable",
     "prefer-stable": true
