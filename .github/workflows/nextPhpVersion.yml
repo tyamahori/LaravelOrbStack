@@ -20,7 +20,7 @@ jobs:
           echo "PHP_VERSION=$(jq -r '.config.nextPhp' composer.json)" >> "$GITHUB_ENV"
           echo "COMPOSER_VERSION=$(jq -r '.config.composerVersion' composer.json)" >> "$GITHUB_ENV"
       - name: Setup PHP
-        uses: shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962 # v2
+        uses: shivammathur/setup-php@c91f2a269170e088f7ac26baf75b2ed61772ce8a # v2
         with:
           php-version: ${{ env.PHP_VERSION }}
           tools: composer:${{ env.COMPOSER_VERSION }}
@@ -61,7 +61,7 @@ jobs:
           echo "PHP_VERSION=$(jq -r '.config.nextPhp' composer.json)" >> "$GITHUB_ENV"
           echo "COMPOSER_VERSION=$(jq -r '.config.composerVersion' composer.json)" >> "$GITHUB_ENV"
       - name: Setup PHP
-        uses: shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962 # v2
+        uses: shivammathur/setup-php@c91f2a269170e088f7ac26baf75b2ed61772ce8a # v2
         with:
           php-version: ${{ env.PHP_VERSION }}
           tools: composer:${{ env.COMPOSER_VERSION }}
@@ -144,7 +144,7 @@ jobs:
           echo "PHP_VERSION=$(jq -r '.config.nextPhp' composer.json)" >> "$GITHUB_ENV"
           echo "COMPOSER_VERSION=$(jq -r '.config.composerVersion' composer.json)" >> "$GITHUB_ENV"
       - name: Setup PHP
-        uses: shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962 # v2
+        uses: shivammathur/setup-php@c91f2a269170e088f7ac26baf75b2ed61772ce8a # v2
         with:
           php-version: ${{ env.PHP_VERSION }}
           tools: composer:${{ env.COMPOSER_VERSION }}
