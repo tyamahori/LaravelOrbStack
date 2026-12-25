@@ -161,42 +161,42 @@
         }
       }
     },
-    "php@8.6.0": {
-      "last_modified": "2026-12-01T11:01:33Z",
+    "php@8.6.1": {
+      "last_modified": "2026-12-24T13:03:40Z",
       "plugin_version": "0.0.4",
-      "resolved": "github:NixOS/nixpkgs/0239e8531fa85b5e6c75eb4bac462c20a9aae230#php86",
+      "resolved": "github:NixOS/nixpkgs/c6886d43ba48ee635b6fdd0959ce725b4d72efd2#php86",
       "source": "devbox-search",
-      "version": "8.6.0",
+      "version": "8.6.1",
       "systems": {
         "aarch64-darwin": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/ddcjzb583x9k213svczlb7k36z21l1xd-php-with-extensions-8.6.0",
+              "path": "/nix/store/d6niam24srkg9axv42xxibnhck5657s3-php-with-extensions-8.6.1",
               "default": true
             }
           ],
-          "store_path": "/nix/store/ddcjzb583x9k213svczlb7k36z21l1xd-php-with-extensions-8.6.0"
+          "store_path": "/nix/store/d6niam24srkg9axv42xxibnhck5657s3-php-with-extensions-8.6.1"
         },
         "aarch64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/pwibw38icbmppcxvdiagg9gf8iwa1b1p-php-with-extensions-8.6.0",
+              "path": "/nix/store/ib7za6wqvmix2x2czlipl0fbn9zj2ikr-php-with-extensions-8.6.1",
               "default": true
             }
           ],
-          "store_path": "/nix/store/pwibw38icbmppcxvdiagg9gf8iwa1b1p-php-with-extensions-8.6.0"
+          "store_path": "/nix/store/ib7za6wqvmix2x2czlipl0fbn9zj2ikr-php-with-extensions-8.6.1"
         },
         "x86_64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/wdcblk2br7nrzmyl320xr4kp6i84wqi9-php-with-extensions-8.6.0",
+              "path": "/nix/store/3225w061q11x0wkwk9fbfyph8cs4lpgz-php-with-extensions-8.6.1",
               "default": true
             }
           ],
-          "store_path": "/nix/store/wdcblk2br7nrzmyl320xr4kp6i84wqi9-php-with-extensions-8.6.0"
+          "store_path": "/nix/store/3225w061q11x0wkwk9fbfyph8cs4lpgz-php-with-extensions-8.6.1"
         }
       }
     }
