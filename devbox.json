@@ -3,8 +3,8 @@
   "packages": [
     "flyctl",
     "go-task@3.53.1",
-    "php@8.6.0",
-    "php85Extensions.redis@latest",
+    "php@8.6.1",
+    "php85Extensions.redis@6.4.0",
     "php85Extensions.xdebug@3.5.3"
   ],
   "env": {
