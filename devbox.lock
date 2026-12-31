@@ -65,51 +65,41 @@
         }
       }
     },
-    "php85Extensions.redis@latest": {
-      "last_modified": "2026-11-04T21:12:09Z",
-      "resolved": "github:NixOS/nixpkgs/6dadaf4375be35033e1c84395adbd53ff5fded96#php85Extensions.redis",
+    "php85Extensions.redis@6.4.0": {
+      "last_modified": "2026-12-30T06:52:16Z",
+      "resolved": "github:NixOS/nixpkgs/c844c734907996d0ba3628f9b4815934b41e6248#php85Extensions.redis",
       "source": "devbox-search",
-      "version": "6.3.0",
+      "version": "6.4.0",
       "systems": {
         "aarch64-darwin": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/3gy2mjfk352zzv6jisf5hac41grbpd6g-php-redis-6.3.0",
+              "path": "/nix/store/jf00yvzwnkvalz1f0s79s1w9y7shprx0-php-redis-6.4.0",
               "default": true
             }
           ],
-          "store_path": "/nix/store/3gy2mjfk352zzv6jisf5hac41grbpd6g-php-redis-6.3.0"
+          "store_path": "/nix/store/jf00yvzwnkvalz1f0s79s1w9y7shprx0-php-redis-6.4.0"
         },
         "aarch64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/1nz56p41ypmnph19bxp40cjzf6ags9pg-php-redis-6.3.0",
+              "path": "/nix/store/j65yk9zjqiksi9kmjphxnlpkng8vhh57-php-redis-6.4.0",
               "default": true
             }
           ],
-          "store_path": "/nix/store/1nz56p41ypmnph19bxp40cjzf6ags9pg-php-redis-6.3.0"
-        },
-        "x86_64-darwin": {
-          "outputs": [
-            {
-              "name": "out",
-              "path": "/nix/store/vf6wmz5cgjd6p4q3y5yzb0wbrhmvppbq-php-redis-6.3.0",
-              "default": true
-            }
-          ],
-          "store_path": "/nix/store/vf6wmz5cgjd6p4q3y5yzb0wbrhmvppbq-php-redis-6.3.0"
+          "store_path": "/nix/store/j65yk9zjqiksi9kmjphxnlpkng8vhh57-php-redis-6.4.0"
         },
         "x86_64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/2j9iazapg6hfg5npmdvhc45kpn2qqcdl-php-redis-6.3.0",
+              "path": "/nix/store/ck378czmcl76mvil5f4s2dp6ffj3lq8p-php-redis-6.4.0",
               "default": true
             }
           ],
-          "store_path": "/nix/store/2j9iazapg6hfg5npmdvhc45kpn2qqcdl-php-redis-6.3.0"
+          "store_path": "/nix/store/ck378czmcl76mvil5f4s2dp6ffj3lq8p-php-redis-6.4.0"
         }
       }
     },
@@ -161,42 +151,42 @@
         }
       }
     },
-    "php@8.6.0": {
-      "last_modified": "2026-12-01T11:01:33Z",
+    "php@8.6.1": {
+      "last_modified": "2026-12-30T06:52:16Z",
       "plugin_version": "0.0.4",
-      "resolved": "github:NixOS/nixpkgs/0239e8531fa85b5e6c75eb4bac462c20a9aae230#php86",
+      "resolved": "github:NixOS/nixpkgs/c844c734907996d0ba3628f9b4815934b41e6248#php86",
       "source": "devbox-search",
-      "version": "8.6.0",
+      "version": "8.6.1",
       "systems": {
         "aarch64-darwin": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/ddcjzb583x9k213svczlb7k36z21l1xd-php-with-extensions-8.6.0",
+              "path": "/nix/store/d6niam24srkg9axv42xxibnhck5657s3-php-with-extensions-8.6.1",
               "default": true
             }
           ],
-          "store_path": "/nix/store/ddcjzb583x9k213svczlb7k36z21l1xd-php-with-extensions-8.6.0"
+          "store_path": "/nix/store/d6niam24srkg9axv42xxibnhck5657s3-php-with-extensions-8.6.1"
         },
         "aarch64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/pwibw38icbmppcxvdiagg9gf8iwa1b1p-php-with-extensions-8.6.0",
+              "path": "/nix/store/ib7za6wqvmix2x2czlipl0fbn9zj2ikr-php-with-extensions-8.6.1",
               "default": true
             }
           ],
-          "store_path": "/nix/store/pwibw38icbmppcxvdiagg9gf8iwa1b1p-php-with-extensions-8.6.0"
+          "store_path": "/nix/store/ib7za6wqvmix2x2czlipl0fbn9zj2ikr-php-with-extensions-8.6.1"
         },
         "x86_64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/wdcblk2br7nrzmyl320xr4kp6i84wqi9-php-with-extensions-8.6.0",
+              "path": "/nix/store/3225w061q11x0wkwk9fbfyph8cs4lpgz-php-with-extensions-8.6.1",
               "default": true
             }
           ],
-          "store_path": "/nix/store/wdcblk2br7nrzmyl320xr4kp6i84wqi9-php-with-extensions-8.6.0"
+          "store_path": "/nix/store/3225w061q11x0wkwk9fbfyph8cs4lpgz-php-with-extensions-8.6.1"
         }
       }
     }
