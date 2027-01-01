@@ -5,7 +5,7 @@ x-common-settings: &healthcheck-settings
 name: laravelorbstack
 services:
   balancer:
-    image: nginx:1.31.11@sha256:cacb487b866d9ff19a3c0080eff3cd5279eb9fdf7cb87a8d7b2a48670c558d05
+    image: nginx:1.31.11@sha256:b7045cf4e8f06ed868be035be6769cf74868104a44c0f137edb65385c9ebbae1
     depends_on:
       php-app:
         condition: service_started
@@ -47,7 +47,7 @@ services:
       - cli
 
   mail:
-    image: axllent/mailpit:v1.35.1@sha256:1f1a10999bb1ff72519f4d2693b1e08d878dd90f3beeb6abb5ecf1889f960721
+    image: axllent/mailpit:v1.35.2@sha256:6193f8a6c9c055a0534a217790bfd6249f03d8ae08c3a12b92f6816c66459b88
     networks:
       default:
         aliases:
@@ -250,7 +250,7 @@ services:
       - cli
 
   setUpStorage:
-    image: amazon/aws-cli:2.43.7@sha256:7c55c4b0a46756763006bc78766dcbcbb30f1642f26a5ec73b31af255bff12bd
+    image: amazon/aws-cli:2.44.11@sha256:6162148aefc9176c2c8612bd0f6380fbf2ca50b8fe8d0c787a3ff63be155e83a
     depends_on:
       storage:
         condition: service_healthy
